@@ -14,7 +14,7 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/bitfocus/companion-module-birddog-studio.git"
+		"url": "git+https://github.com/bitfocus/companion-module-birddog-converters.git"
 	},
 	"devDependencies": {
 		"@companion-module/tools": "^2.9.0",
